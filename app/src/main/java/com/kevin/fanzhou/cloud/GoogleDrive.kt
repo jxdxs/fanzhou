@@ -110,8 +110,8 @@ class GoogleDrive(source: Source) : CloudDrive(source) {
         const val API = "https://www.googleapis.com/drive/v3"
         const val FOLDER = "application/vnd.google-apps.folder"
         /** rclone's public desktop OAuth client (from rclone's source); users may enter their own. */
-        const val DEFAULT_CLIENT_ID = "202264815644.apps.googleusercontent.com"
-        const val DEFAULT_CLIENT_SECRET = "X4Z3ca8xfWDb1Voo-F9a7ZxJ"
+        const val DEFAULT_CLIENT_ID = ""
+        const val DEFAULT_CLIENT_SECRET = ""
         const val REDIRECT_PORT = 53682
         const val REDIRECT = "http://127.0.0.1:$REDIRECT_PORT/"
         const val SCOPE = "https://www.googleapis.com/auth/drive"
